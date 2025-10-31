@@ -1,4 +1,3 @@
-# CompTIA A+ Study Guide
 <img src="https://www.umw.edu/cps/wp-content/uploads/sites/48/2022/07/aplus-logo-300x250.png" width="164"> <br/>
 Self-Study notes for the A+ exams. My first milestone for breaking into an IT career!
 ## Core 1 (220-1201)
