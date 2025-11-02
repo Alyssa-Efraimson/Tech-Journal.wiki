@@ -1,4 +1,4 @@
-# Units of Data
+
 It is important to know Computers measure data transfer and storage using **Bits** or **Bytes**.
 
 **Bit** ("b")- Binary digit, a single bit can store only a 1 OR a 0. Used in **Data Transfer**.
