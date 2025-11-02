@@ -10,6 +10,10 @@
 
 # USB Cables
 
+## USB Versions
+![alt](https://github.com/Alyssa-Efraimson/Tech-Journal/blob/main/Assets/USBVersions.PNG)
+## USB Lengths
+![alt](https://github.com/Alyssa-Efraimson/Tech-Journal/blob/main/Assets/USBLength.PNG)
 
 * Longer cables cause signal deterioration, which will slow speeds.
 * USB Cables can be used to power devices
