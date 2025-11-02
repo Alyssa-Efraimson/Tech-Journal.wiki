@@ -2,6 +2,9 @@
 Self-Study notes for the A+ exams. My first milestone for breaking into an IT career!
 ## Core 1 (220-1201)
 Focusing on hardware and Networking
+
+* Troubleshooting Methodology
+
 ### 
 ## Core 2 (220-1202)
 Focusing on software, OS and Cyber security basics
