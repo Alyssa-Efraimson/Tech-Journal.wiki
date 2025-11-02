@@ -144,4 +144,34 @@ has backwards compatibility
 ## SATA 15-Pin Power Connector
 * provides power
 
+# External SATA (eSATA)
+* same cable as SATA but on the outside
+* eSATA rev 2 & 3 are much faster than USB 2.0, but slower than USB 3 & 4.
+
+# Small Computer Systems Interface (SCSI)
+* Legacy parallel bus connector that allowed daisy chaining
+* Not common unless is company that used old tech
+
+### Narrow SCSI 
+Supported up to 7 devices
+
+### Wide SCSI
+Supported up to 15 devices
+
+### High density Cable
+Uses 68 pins to carry data
+
+### MOLEX Connector
+Provides power for SCSI Device
+
+### Single Connector Attachment (SCA)
+80-pin connector that provided both power and data for SCSI devices that supported it
+
+# Serial Attached SCSI (SAS)
+* high performance data transfer tech.
+* faster transfer speeds up to 24 Gbps
+* Backward compatible with other SATA Drives
+* Designed for 24/7 operations
+
+
 </details>
