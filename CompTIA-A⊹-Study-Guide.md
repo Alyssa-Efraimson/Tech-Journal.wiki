@@ -4,6 +4,7 @@ Self-Study notes for the A+ exams. My first milestone for breaking into an IT ca
 Focusing on hardware and Networking
 
 * [Troubleshooting Methodology](https://github.com/Alyssa-Efraimson/Tech-Journal/wiki/Troubleshooting-Methodology)
+* Cable Types
 
 ### 
 ## Core 2 (220-1202)
