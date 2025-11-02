@@ -9,4 +9,4 @@ It is important to know Computers measure data transfer and storage using **Bits
 
 ![alt](https://image.semiconductor.samsung.com/image/samsung/p6/semiconductor/suppport/toolsandresources/dictionary/bits-and-bytes-units-of-data_2_en.jpeg?$ORIGIN_JPG$)
 
-![alt]()
+![alt](https://github.com/Alyssa-Efraimson/Tech-Journal/blob/main/Assets/bitprefixes.PNG)
