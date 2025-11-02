@@ -5,7 +5,7 @@ Focusing on hardware and Networking
 
 * [Troubleshooting Methodology](https://github.com/Alyssa-Efraimson/Tech-Journal/wiki/Troubleshooting-Methodology)
 * [Units of Data](https://github.com/Alyssa-Efraimson/Tech-Journal/wiki/Units-of-Data)
-* [Cable Types] (https://github.com/Alyssa-Efraimson/Tech-Journal/wiki/Cable-Types)
+* [Cable Types](https://github.com/Alyssa-Efraimson/Tech-Journal/wiki/Cable-Types)
 
 ### 
 ## Core 2 (220-1202)
