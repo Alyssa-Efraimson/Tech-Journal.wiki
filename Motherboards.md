@@ -74,8 +74,49 @@ Advanced RISC Machine (ARM)
 
 devices that are not windows based tend to use ARM.
 
-# Motherboard Connectors
+# Expansion Cards
 
+5 diff types (but only 2 are seen in modern PCS)
 
+PCI - first 32-bit expansion card
+- old tech
+- maximum bus speed of 33 MHz or 133 MBps
 
+PCI-X - 64-bit expansion card (133 MHz)
+-PCI-X 2 has a 266MHz bus
+- mostly used for networking and audio cards but NOT graphic, thats why Accelerated Graphics Ports (AGP) were created.
+
+PCIe (Peripheral Component Interconnect Express)  - REPLACES PCI, PCI-X and AGP
+- each component plugged in get data directly to the motherboard w/o having to share with other ports
+- has x1, x4, x8 and x16 busses
+- x1 is common for modems, network, wireless, i/o and audio
+- x16 is for graphics cards
+- determined by motherboard form factor
+- all slots provide 25 watts of power, but the dedicated Graphics slot provides up to 75 watts
+
+Mini-PCIe
+- standard PCIe w/ smaller form factor
+- found inside laptops, for wireless networking
+
+# 7 Motherboard Installation steps
+1. Review Documentation
+2. Place motherboard so port cluster is on rear of case
+3. insert standoffs that match hole in motherboard
+4. Install processors and memory modules b4 installing motherboards
+5. recheck alignment and standoff positions
+6. secure standoffs using appropriate screw type (do not overtighten)
+7. Install power supply and other add-ons to finish build
+
+# Expansion Card Types
+
+Video Card (graphic adaptors) - gives quality signal for monitors
+- high speed memory
+
+Video Capture Card - Takes vid signals and processes them
+
+Sound/Audio Card - Gives better output thru audio
+
+Network Interface Card (NIC) - gives you additional network capabilities. Like adding fiber connection, wireless networking etc. 
+
+Riser Card - Special card that goes into dedicated slot, allows you to make cards go horizontally instead of vertically due to space restrictions. 
 
