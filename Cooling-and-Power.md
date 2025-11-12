@@ -48,9 +48,27 @@ Molex Connector - Used for IDE and PATA hard disks, CDs and DVD drives.
 
 Y Connector - takes one connector and makes it into 2!
 
+# Input and Output Voltages
 
+US PSU - 120VAC (low line power)
 
+EU PSU - 230VAC (high line power)
 
+Most PSU support multi-voltage BUT now they have Voltage Sensing/Dual Voltage PSUs - Automatically detects voltage and converts proper DC
 
+PC neee/use +3.3VDC - +5VDC - +/-12VDC (most important)
 
+Once created, the power goes to all of the connectors.
+
+# Wattage Rating
+
+PSU Output capacity
+
+Standard PC: 200-300 watts
+
+Gaming PC: 500-900 watts
+
+To get you wattage you use: A x V / I x V
+
+PSUs are NOT 100% efficient!
 
