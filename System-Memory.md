@@ -1,1 +1,82 @@
-lalaa i love system memory
+## Random Access Memory (RAM)
+Used to load applications and files into a non-persistent, fast storage area
+(Cheap and fast way to improve performance!)
+
+For offices - 16GB RAM
+
+For Gaming/Server - 32/64GB RAM
+
+Cache - Hi speed memory (small space but fast!)
+
+Storage - Mass storage devices that hold more data but are slower than Cache
+
+Disk Cache - Pulls files from disc into memory and replaces old file
+
+RAM is electronic and very fast vs Hard drives are slow and physical
+
+## Addressing memory 
+Processor reaching the files inside the RAM (all data has a diff address inside ram)
+
+Data Pathway - To send and receive info
+
+Address Pathway - To determine where the data is located
+
+Memory -> Memory Controller -(Bus)-> CPU
+
+32bit (x86) - 4 Billion address locations (MAX! 4GB of Data) 
+64bit (x64) - 184 quintillion (16EB of Data / More than 4GB!)
+
+## Memory Modules
+
+Single Bank - any module in any slot (modern)
+
+Paired bank - requires paired banks
+
+Larger motherboards have more memory slots etc.
+
+Dual Data Rate (DDR) - most common type of memory used in most systems
+
+Throughput - Calculated based on the bus speed and the width of the data bus
+
+Dynamic RAM (DRAM) - Oldest type of MEM that require frequent Refresh
+
+Static RAM (SRAM) - Solved constant refresh but SUPER EXPENSIVE
+
+Synchronous RAM (SDRAM) - First MEM Module that operates at same speed as motherboard bus
+
+Double Data Rate Synchronous Dynamic RAM (DDRSDRAM) - Doubles transfer speed of SRAM Module (184-pin connector)
+
+DDR2 - Higher latency and faster access to external bus (240-pin connector)
+
+DDR3 - lower volt and higher speed (240 keyed pin connector) 
+- throughput is 6.4 to 17 GB/s with max module size of 8GB per mem module
+
+DDR4 -  12.8 - 25.6 GB/s throughput, 32GB per module
+
+DDR5 - 38.4 - 51.2 throughput, 128GB module size
+
+### Size of modules
+
+Small outline dual in-line Memory Module (SODIMM) - Classified as DDR3,4,5. 
+
+## Multi-channel Memory
+uses 2 diff memory modules to increase performance and throughput
+
+Single chan mem - 64-bit data bus
+
+Dual chan mem - 128-bit data bus
+
+interleaving gives increased performance. its like using 2 horses on a cart. 
+
+goes up to quad channel, but check your motherboard manual to see what it supports.
+
+Should use same model, speed and throughput!
+
+## ECC Memory
+
+Non-Parity Memory - Standard memory, doesnt check for errors *most common and cheap*
+
+Parity Memory - Basic checking to ensure memory contents are reliable *more expensive and slower, but more reliable*
+
+
+
