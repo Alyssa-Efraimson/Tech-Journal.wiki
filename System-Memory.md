@@ -74,9 +74,36 @@ Should use same model, speed and throughput!
 
 ## ECC Memory
 
-Non-Parity Memory - Standard memory, doesnt check for errors *most common and cheap*
+Non-Parity Memory - Standard memory, doesnt check for errors (most common and cheap)
 
-Parity Memory - Basic checking to ensure memory contents are reliable *more expensive and slower, but more reliable*
+Parity Memory - Basic checking to ensure memory contents are reliable (more expensive and slower, but more reliable)
+
+Mem that has Parity check is going to do basic calcs based on what its seeing - verifies if its good, if not itll throw an error.
+Every byte has an associated parity bit.
+Wont be able to detect if 2 bits are changed
+
+odd number added up - 1 Parity Bit
+
+Even Number - 0 Parity Bit
+
+90% of errors are single bit. BUT thats not good enough for high stakes application.
+
+Error Correcting Code (ECC) - memory that takes parity up a notch by detecting AND correcting errors
+
+uses Buffered/registered mem - additional hardware (register) between mem and CPU
+systems require buffering or registering data to reduce electrical load
+to use, the motherboard and CPU must support it.
+all modules have to be ECC or not, it will cause errors.
+
+## Virtual Memory/Page File
+Block of space on Hard Drive that is allocated by the OS and pretends to be RAM
+
+Page file - Windows
+
+Swap Space - Linux/MAC
+
+They're the same thing - a hidden file on a storage device that pretends to be sys memory
+
 
 
 
