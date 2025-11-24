@@ -82,4 +82,55 @@ RAID can be can be categorized bt
 -Fault Tolerant: RAID1/5/6 if a single component fails
 -Disaster Tolerant: has two independent zones with full access to data (can lose either half but it still functions) RAID10
 
+### Removable Storage
+Any storage device that can be moved w/o having to remove it from the inside of the case
+
+Flash drives, memory cards, tape drives, floppy
+
+## hot-swappable
+capable of being removed w/o disrupting the power (USB, thunderbolt, eSATA)
+
+SATA Supports hot swapping but only if you enable AHCI  (Advanced Host Controller Interface) usually not enabled by default
+
+# Memory Cards
+SD
+MiniSD
+MicroSD
+CompactFlash
+MemoryStick
+
+in order to write and read, you need a memory card reader!
+
+## Tape Drives
+Uses magnetic tape and is placed in a reader. Basically legacy cloud. backups stored to tapes, then can be easily shipped to other facilities.
+Standard taped = 140GB
+LTO Ultrium Tape = 3TB data
+
+# Optical Drives
+CD/DVD/Blu-ray
+
+CDs are the oldest and dont hold much data (650-700MB). uses lasers to burn data onto and read. Long Wavelength
+
+DVDs can hold up to 4.7 - 8.4GBs - red laser light to read. med wavelength
+
+Bluray uses blue lazer - holds 25-50GB of data. uses short wavelength
+
+Come in 3 types 
+
+ROM, write once, Write many or erasable.
+
+Optical drive speed in called an X-rating:
+CDs:
+1X for music, pretty slow/ 150KBs
+2X/4X/16X/24X for Data. multiply number by that 150KBs to get value
+DVDs:
+1X = 1.385 MBs
+Bluray:
+1X = 4.5MBs (typical speed is 8X)
+
+Optical drives need an open bay, connected by SATA or you can use portable readers with USB.
+
+
+
+
 
